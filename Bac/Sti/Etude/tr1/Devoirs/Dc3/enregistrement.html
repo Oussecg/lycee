@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+        <link rel="stylesheet" href="mesStyles.css">
+        <script src="controle.js"></script>
+	</head>
+	<body>
+		<form action="enregistrement.php" method="get" onsubmit="return verif1();">
+			<fieldset>
+				<legend>Enregistrement d'un testeur</legend>
+				<div>
+					<label for="">N°Permis:</label>
+					<input type="text" name="" id="Np" />
+				</div>
+
+				<div>
+					<label for="">Nom:</label>
+					<input type="text" name="" id="nom" />
+				</div>
+
+				<div>
+					<label for="">Prénom:</label>
+					<input type="text" name="" id="pr" />
+				</div>
+
+				<div>
+					<label for="">Genre:</label>
+
+					<span>
+						<input type="radio" name="Gen" id="" />
+						Féminin
+					</span>
+
+					<span>
+						<input type="radio" name="Gen" id="" />
+						Masculin
+					</span>
+				</div>
+
+				<div>
+					<label for="">Ville:</label>
+					<select name="" id="vill">
+                        <option value="Null">Choisir une ville</option>
+                        <option value="G">Gafsa</option>
+                        <option value="K">Kef</option>
+                        <option value="S">Sousse</option>
+                        <option value="T">Tunis</option>
+                    </select>
+				</div>
+
+				<div>
+					<input type="reset" value="Annuler" class="btn"/>
+					<input type="submit" value="Ajouter" class="btn"/>
+				</div>
+			</fieldset>
+		</form>
+	</body>
+</html>

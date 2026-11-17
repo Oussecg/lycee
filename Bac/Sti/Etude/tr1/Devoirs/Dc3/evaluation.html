@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Evaluation</title>
+		<link rel="stylesheet" href="mesStyles.css" />
+		<script src="controle.js"></script>
+	</head>
+	<body onload="DateAuj();">
+		<form action="" method="get" onsubmit="return verif2();">
+			<fieldset>
+				<legend>Evaluation d'un modèle</legend>
+
+				<div>
+					<span>
+						<label for="">N°Permis:</label>
+						<input type="text" name="" id="Np" />
+					</span>
+
+					<span>
+						<label for="">Modèle testé:</label>
+						<select name="" id="md">
+							<option value="Null">Choisir une ville</option>
+							<option value="WI">WALLYS IRIS</option>
+							<option value="W6">WALLYS 619</option>
+							<option value="W2">WALLYS 216</option>
+						</select>
+					</span>
+				</div>
+
+                <div>
+                    <label for="">Date de test</label>
+                    <input type="date" name="" id="dt">
+                </div>
+
+				<div>
+					<label for="">Notes attribués:</label>
+
+					<span>
+						<label for="">Sécurité:</label>
+						<input type="number" name="" id="sec" oninput="noteMoy('sec')"/>
+					</span>
+
+					<span>
+						<label for="">Conduite:</label>
+						<input type="number" name="" id="cond" oninput="noteMoy('cond')"/>
+					</span>
+
+					<span>
+						<label for="">Confort:</label>
+						<input type="number" name="" id="conf" oninput="noteMoy('conf')"/>
+					</span>
+
+					<span>
+						<label for="">Je ne suis pas un rebot:</label>
+						<input type="text" name="" id="robo" />
+					</span>
+
+					<span>
+						<label for="">captcha:</label>
+						<input type="text" name="" id="cap" readonly/>
+					</span>
+
+                    <span>
+                        Note <output id="out">:</output> / 5
+                    </span>
+				</div>
+
+				<div>
+					<input type="reset" value="Annuler" class="btn" />
+					<input type="submit" value="Valider" class="btn" />
+				</div>
+			</fieldset>
+		</form>
+	</body>
+</html>
