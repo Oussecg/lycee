@@ -36,12 +36,14 @@ def Afficher():
                 test = True
     
     # affichage de donnés
+    l = 0
     for i in range(k):
-        w.tW.insertRow(i)
-        w.tW.setItem(i, 0, QTableWidgetItem(T[i]["NCIN"]))
-        w.tW.setItem(i, 1, QTableWidgetItem(T[i]["NomPrenom"]))
-        w.tW.setItem(i, 2, QTableWidgetItem(str(T[i]["Score"])))
-    
+        if (T[i]["Score"] >= 3):
+            w.tW.insertRow(l)
+            w.tW.setItem(l, 0, QTableWidgetItem(T[i]["NCIN"]))
+            w.tW.setItem(l, 1, QTableWidgetItem(T[i]["NomPrenom"]))
+            w.tW.setItem(l, 2, QTableWidgetItem(str(T[i]["Score"])))
+            l += 1
         
 
 
